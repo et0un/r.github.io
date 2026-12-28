@@ -53,7 +53,7 @@ a{color:inherit}
 .topic-title{padding:16px 22px;font-size:17px;line-height:1.3}
 .tags{display:flex;gap:9px;flex-wrap:wrap;padding:12px}
 .tag{display:inline-flex;align-items:center;padding:6px 11px;border-radius:7px;font-size:12px;background:#333;line-height:1;white-space:nowrap}
-.actual{background:#164d49;color:#cffff7}
+.tag.actual{background:var(--orange);color:#092d27;font-weight:650}
 .theory{background:var(--blue);color:#bfe5ff}
 .practice,.soft{background:var(--purple);color:#ead6ff}
 .home{background:var(--green);color:#c7ffdb}
@@ -506,4 +506,59 @@ a.resource-detail-card.internal-card:hover:after{transform:translateX(3px)}
   .media-layout{width:100%!important;gap:18px}
   .embedded-media{width:100%!important}
   .course-code{font-size:13px;padding-left:14px;padding-right:14px}
+}
+
+/* Readable comparisons in lectures and Studio previews. */
+.lecture-article .table-wrap{width:100%;overflow-x:auto;margin:24px 0}
+.lecture-article .table-wrap table{width:100%;border-collapse:collapse;color:inherit;font-size:17px;line-height:1.55}
+.lecture-article .table-wrap th,.lecture-article .table-wrap td{text-align:left;vertical-align:top;padding:14px 18px;border-bottom:1px solid #303030}
+.lecture-article .table-wrap th{font-weight:600;color:inherit;background:#151515}
+.lecture-article .table-wrap td:first-child{width:25%;min-width:140px}
+@media(max-width:760px){.lecture-article .table-wrap table{font-size:15px;min-width:500px}.lecture-article .table-wrap th,.lecture-article .table-wrap td{padding:12px}}
+
+
+/* Explicit card sizing avoids percentage-height grid items on tablet Safari. */
+.home-page #topicList .topic{min-width:0;min-height:92px;color:#f4f4f4}
+.home-page #topicList .topic-title{min-width:0;overflow-wrap:break-word;color:#f4f4f4}
+.home-page #topicList .tags{min-width:0}
+.home-page #topicList .thumb{height:92px;min-height:92px;align-self:center}
+.home-page #topicList .thumb.has-thumbnail{background:#0b0b0b}
+.home-page #topicList .thumb.has-thumbnail img{position:static;display:block;width:100%;height:92px;object-fit:contain}
+@media(max-width:1100px){
+  .home-page #topicList .topic{grid-template-columns:104px minmax(0,1fr) 28px;grid-template-rows:auto auto}
+  .home-page #topicList .thumb{grid-column:1;grid-row:1 / 3}
+  .home-page #topicList .topic-title{grid-column:2;grid-row:1;padding:14px 14px 6px}
+  .home-page #topicList .tags{grid-column:2;grid-row:2;padding:4px 14px 14px}
+  .home-page #topicList .go{grid-column:3;grid-row:1 / 3}
+}
+@media(max-width:520px){
+  .home-page #topicList .topic{grid-template-columns:80px minmax(0,1fr) 24px}
+}
+
+/* Comfortable lecture headings and compact course navigation. */
+.lecture-article h1,
+.resource-page .resource-article h1{
+  font-size:clamp(38px,4.5vw,64px);
+  line-height:1.08;
+  letter-spacing:-.012em;
+  overflow-wrap:break-word;
+}
+.lecture-article h2,
+.resource-page .resource-article h2{letter-spacing:-.012em;line-height:1.16}
+.sidebar-head{padding:20px 16px 12px;font-size:13px;letter-spacing:.01em}
+.sidebar-topic{grid-template-columns:26px 34px minmax(0,1fr);min-height:54px}
+.sidebar-number{font-size:11px}
+.sidebar-thumb{width:32px;height:32px}
+.sidebar-copy{padding:10px 10px 10px 8px}
+.sidebar-title{font-size:12.5px;line-height:1.35;overflow-wrap:break-word}
+@media(min-width:961px){
+  .lecture-shell{grid-template-columns:248px minmax(0,1fr)}
+  .lecture-main{padding-left:clamp(28px,3.2vw,54px);padding-right:clamp(28px,3.2vw,54px)}
+}
+@media(max-width:960px){
+  .lecture-sidebar{width:min(320px,88vw)}
+}
+@media(max-width:520px){
+  .lecture-article h1,
+  .resource-page .resource-article h1{font-size:36px;line-height:1.1;letter-spacing:-.01em}
 }
