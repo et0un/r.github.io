@@ -1,6 +1,5 @@
 window.COURSE_RESOURCES = [
   {slug:'lists', icon:'📚', title:'Списки и материалы'},
-  {slug:'software', icon:'🖱️', title:'Программное обеспечение'},
   {slug:'exam', icon:'📕', title:'Зачёт'},
   {slug:'contact', icon:'✍️', title:'Контакты'}
 ];

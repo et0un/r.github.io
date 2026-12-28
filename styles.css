@@ -36,7 +36,7 @@ a{color:inherit}
 .prose{max-width:1040px;color:#c8c8c8;font-size:clamp(16px,1.6vw,20px);line-height:1.65}
 .prose p{margin:0 0 1.2em}
 .link-scroll{position:relative}
-.link-track{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.link-track{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .resource{min-height:105px;border:1px solid var(--line);border-radius:12px;padding:18px 22px;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:18px;align-items:center;color:white;text-decoration:none;background:linear-gradient(120deg,#111,#0b0b0b);transition:.25s}
 .resource:hover{transform:translateY(-3px);border-color:#555}
 .resource b{width:44px;height:44px;display:grid;place-items:center;font-size:27px;line-height:1;text-align:center}
