@@ -60,9 +60,9 @@ if (currentTopic) {
     tags.hidden = topicTags(currentTopic).length === 0;
   }
 
-  document.title = `${currentTopic.title} — Режиссура интерактивного контента`;
+  document.title = `${currentTopic.title} — Режиссура интерактивных медиа`;
   const description = document.querySelector('meta[name="description"]');
-  if (description) description.content = `${currentTopic.title} — курс «Режиссура интерактивного контента»`;
+  if (description) description.content = `${currentTopic.title} — курс «Режиссура интерактивных медиа»`;
 }
 
 // Предыдущая / следующая — тоже по позиции темы в topics.js.
